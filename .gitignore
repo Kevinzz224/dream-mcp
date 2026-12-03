@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+schedules.json
+fp10_profile.json
+hardware_schedule_backup.json
+probe_*.json
